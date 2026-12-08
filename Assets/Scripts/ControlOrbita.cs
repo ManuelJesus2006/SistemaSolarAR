@@ -8,6 +8,7 @@ public class ControlOrbita : MonoBehaviour
     void Start()
     {
         orbitas = GetComponentsInChildren<Orbita>();
+        SetOrbitas(activo);
     }
 
     // Llamar desde el Toggle de la UI
