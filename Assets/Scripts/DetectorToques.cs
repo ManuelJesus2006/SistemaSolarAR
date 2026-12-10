@@ -8,6 +8,7 @@ public class DetectorToques : MonoBehaviour
 {
     public Camera aRCamera;
     public GameObject screenInfoPlaneta;
+    public PanelPlaneta panelPlaneta;
 
     [Header("Visor 3D en UI")]
     public MeshRenderer renderPlanetaUI;
@@ -18,6 +19,10 @@ public class DetectorToques : MonoBehaviour
     void Start()
     {
         if (aRCamera == null) aRCamera = Camera.main;
+
+        // Si no se asignó manualmente en el Inspector, lo buscamos en el propio panel
+        if (panelPlaneta == null && screenInfoPlaneta != null)
+            panelPlaneta = screenInfoPlaneta.GetComponent<PanelPlaneta>();
     }
 
     void Update()
@@ -84,8 +89,14 @@ public class DetectorToques : MonoBehaviour
         // Apaga el Plane Finder entero para que Vuforia deje de crear Anchors al arrastrar
         if (planeFinderObj != null) planeFinderObj.SetActive(false);
 
-        // Mostrar el panel de información
-        if (screenInfoPlaneta != null) screenInfoPlaneta.SetActive(true);
+        // Cargar los datos del planeta tocado y mostrar el panel de información
+        if (panelPlaneta == null && screenInfoPlaneta != null)
+            panelPlaneta = screenInfoPlaneta.GetComponent<PanelPlaneta>();
+
+        if (panelPlaneta != null)
+            panelPlaneta.Mostrar(nombrePlaneta);
+        else if (screenInfoPlaneta != null)
+            screenInfoPlaneta.SetActive(true);
     }
 
     public void CerrarPanel()
