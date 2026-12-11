@@ -19,9 +19,9 @@ public class ControlOrbita : MonoBehaviour
     private void InicializarComponentes()
     {
         if (orbitas == null)
-            orbitas = GetComponentsInChildren<Orbita>(true);
+            orbitas = FindObjectsByType<Orbita>(FindObjectsInactive.Include, FindObjectsSortMode.None);
         if (rotaciones == null)
-            rotaciones = GetComponentsInChildren<RotacionPropia>(true);
+            rotaciones = FindObjectsByType<RotacionPropia>(FindObjectsInactive.Include, FindObjectsSortMode.None);
     }
 
     // Llamar desde el Toggle de la UI
