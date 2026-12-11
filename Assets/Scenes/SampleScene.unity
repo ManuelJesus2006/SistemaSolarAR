@@ -820,6 +820,7 @@ GameObject:
   m_Component:
   - component: {fileID: 616906228}
   - component: {fileID: 616906229}
+  - component: {fileID: 616906230}
   m_Layer: 0
   m_Name: Mercury_Pivot
   m_TagString: Untagged
@@ -855,8 +856,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ab421776243f71143ae75e566e53d0d7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Orbita
-  velocidad: 20
+  velocidad: 40
   enOrbita: 1
+--- !u!114 &616906230
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 616906227}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23d535d9be77ea64c864800477fc5390, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RotacionPropia
+  eje: {x: 0, y: 1, z: 0}
+  velocidad: 80
+  activo: 0
 --- !u!1 &619734512
 GameObject:
   m_ObjectHideFlags: 0
@@ -867,6 +883,7 @@ GameObject:
   m_Component:
   - component: {fileID: 619734513}
   - component: {fileID: 619734514}
+  - component: {fileID: 619734515}
   m_Layer: 0
   m_Name: Mars_Pivot
   m_TagString: Untagged
@@ -902,8 +919,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ab421776243f71143ae75e566e53d0d7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Orbita
-  velocidad: 14
+  velocidad: 5.3
   enOrbita: 1
+--- !u!114 &619734515
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 619734512}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23d535d9be77ea64c864800477fc5390, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RotacionPropia
+  eje: {x: 0, y: 1, z: 0}
+  velocidad: 50
+  activo: 1
 --- !u!1 &650104490
 GameObject:
   m_ObjectHideFlags: 0
@@ -1769,6 +1801,7 @@ GameObject:
   m_Component:
   - component: {fileID: 869653160}
   - component: {fileID: 869653161}
+  - component: {fileID: 869653162}
   m_Layer: 0
   m_Name: Neptune_Pivot
   m_TagString: Untagged
@@ -1804,8 +1837,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ab421776243f71143ae75e566e53d0d7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Orbita
-  velocidad: 6
+  velocidad: 0.06
   enOrbita: 1
+--- !u!114 &869653162
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 869653159}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23d535d9be77ea64c864800477fc5390, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RotacionPropia
+  eje: {x: 0, y: 1, z: 0}
+  velocidad: 6
+  activo: 1
 --- !u!1 &884353229
 GameObject:
   m_ObjectHideFlags: 0
@@ -2135,6 +2183,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RotadorPlanetaUI
   planetaUI: {fileID: 1813883954}
   sensibilidad: 0.4
+--- !u!1 &1051792715 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5328152468986862041, guid: 6d6b3e016bd2af6429f234edca9125f9, type: 3}
+  m_PrefabInstance: {fileID: 1144182201}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1055634950
 GameObject:
   m_ObjectHideFlags: 0
@@ -2145,6 +2198,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1055634951}
   - component: {fileID: 1055634952}
+  - component: {fileID: 1055634953}
   m_Layer: 5
   m_Name: Rotar o no
   m_TagString: Untagged
@@ -2192,7 +2246,7 @@ MonoBehaviour:
     m_SelectOnDown: {fileID: 0}
     m_SelectOnLeft: {fileID: 0}
     m_SelectOnRight: {fileID: 0}
-  m_Transition: 1
+  m_Transition: 0
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
@@ -2215,13 +2269,25 @@ MonoBehaviour:
   m_Interactable: 1
   m_TargetGraphic: {fileID: 2089857622}
   toggleTransition: 1
-  graphic: {fileID: 1270582772}
+  graphic: {fileID: 0}
   m_Group: {fileID: 0}
   onValueChanged:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 54330240}
-        m_TargetAssemblyTypeName: ControlOrbita, Assembly-CSharp
+        m_TargetAssemblyTypeName: ControlOrbitas, Assembly-CSharp
+        m_MethodName: SetOrbitas
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: ControlOrbitas, Assembly-CSharp
         m_MethodName: SetOrbitas
         m_Mode: 0
         m_Arguments:
@@ -2233,6 +2299,32 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
   m_IsOn: 1
+--- !u!114 &1055634953
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1055634950}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 408b9ec09071eca4fb9eaf21c5f71e61, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ToggleSwitch
+  handle: {fileID: 1800717496}
+  fondo: {fileID: 2089857622}
+  usarColoresModernos: 1
+  colorActivo: {r: 0.2, g: 0.8, b: 0.3, a: 1}
+  colorInactivo: {r: 0.7207546, g: 0.10199348, b: 0.10199348, a: 1}
+  colorHandle: {r: 1, g: 1, b: 1, a: 1}
+  velocidad: 12
+  escalaAlPulsar: 1.12
+  ajustarTamanoPorDispositivo: 1
+  factorTamanoTablet: 1.85
+  factorTamanoMovil: 1.4
+  pulgadasMinimasTablet: 6.8
+  ajustarASafeArea: 1
+  margenExtra: {x: 20, y: 20}
 --- !u!1 &1068274363
 GameObject:
   m_ObjectHideFlags: 0
@@ -2426,13 +2518,31 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5328152468986862041, guid: 6d6b3e016bd2af6429f234edca9125f9, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1144182206}
   m_SourcePrefab: {fileID: 100100000, guid: 6d6b3e016bd2af6429f234edca9125f9, type: 3}
 --- !u!4 &1144182202 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3974889122974722445, guid: 6d6b3e016bd2af6429f234edca9125f9, type: 3}
   m_PrefabInstance: {fileID: 1144182201}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1144182206
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1051792715}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23d535d9be77ea64c864800477fc5390, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RotacionPropia
+  eje: {x: 0, y: 1, z: 0}
+  velocidad: 1.4
+  activo: 1
 --- !u!1 &1170213772
 GameObject:
   m_ObjectHideFlags: 0
@@ -2467,7 +2577,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 9, y: -0.5}
+  m_AnchoredPosition: {x: 67.4, y: -8.6}
   m_SizeDelta: {x: -28, y: -3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1170213774
@@ -2822,81 +2932,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1270582770
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1270582771}
-  - component: {fileID: 1270582773}
-  - component: {fileID: 1270582772}
-  m_Layer: 5
-  m_Name: Checkmark
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1270582771
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1270582770}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 2089857621}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 20, y: 20}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1270582772
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1270582770}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!222 &1270582773
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1270582770}
-  m_CullTransparentMesh: 1
 --- !u!43 &1335854881
 Mesh:
   m_ObjectHideFlags: 0
@@ -3085,6 +3120,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1447906335}
   - component: {fileID: 1447906336}
+  - component: {fileID: 1447906337}
   m_Layer: 0
   m_Name: Earth_Pivot
   m_TagString: Untagged
@@ -3120,8 +3156,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ab421776243f71143ae75e566e53d0d7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Orbita
-  velocidad: 16
+  velocidad: 10
   enOrbita: 1
+--- !u!114 &1447906337
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1447906334}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23d535d9be77ea64c864800477fc5390, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RotacionPropia
+  eje: {x: 0, y: 1, z: 0}
+  velocidad: 60
+  activo: 1
 --- !u!1 &1566963214
 GameObject:
   m_ObjectHideFlags: 0
@@ -3672,6 +3723,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1758744562}
   - component: {fileID: 1758744563}
+  - component: {fileID: 1758744564}
   m_Layer: 0
   m_Name: Jupiter_Pivot
   m_TagString: Untagged
@@ -3707,7 +3759,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ab421776243f71143ae75e566e53d0d7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Orbita
-  velocidad: 12
+  velocidad: 0.84
   enOrbita: 1
 --- !u!23 &1813883951 stripped
 MeshRenderer:
@@ -3719,6 +3771,96 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 936160386664671047, guid: e42c5803534a20e4fb09be834feb9ae1, type: 3}
   m_PrefabInstance: {fileID: 6297576014214517901}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1758744564
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1758744561}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23d535d9be77ea64c864800477fc5390, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RotacionPropia
+  eje: {x: 0, y: 1, z: 0}
+  velocidad: 30
+  activo: 1
+--- !u!1 &1800717495
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1800717496}
+  - component: {fileID: 1800717498}
+  - component: {fileID: 1800717497}
+  m_Layer: 5
+  m_Name: Image
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1800717496
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1800717495}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2089857621}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -17, y: 0}
+  m_SizeDelta: {x: 26, y: 26}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1800717497
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1800717495}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1800717498
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1800717495}
+  m_CullTransparentMesh: 1
 --- !u!1 &1856261137
 GameObject:
   m_ObjectHideFlags: 0
@@ -3729,6 +3871,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1856261138}
   - component: {fileID: 1856261139}
+  - component: {fileID: 1856261140}
   m_Layer: 0
   m_Name: Venus_Pivot
   m_TagString: Untagged
@@ -3764,8 +3907,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ab421776243f71143ae75e566e53d0d7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Orbita
-  velocidad: 18
+  velocidad: 16.3
   enOrbita: 1
+--- !u!114 &1856261140
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1856261137}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23d535d9be77ea64c864800477fc5390, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RotacionPropia
+  eje: {x: 0, y: 1, z: 0}
+  velocidad: 70
+  activo: 1
 --- !u!1 &1976148749
 GameObject:
   m_ObjectHideFlags: 0
@@ -3776,6 +3934,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1976148750}
   - component: {fileID: 1976148751}
+  - component: {fileID: 1976148752}
   m_Layer: 0
   m_Name: Saturn_Pivot
   m_TagString: Untagged
@@ -3811,8 +3970,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ab421776243f71143ae75e566e53d0d7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Orbita
-  velocidad: 10
+  velocidad: 0.34
   enOrbita: 1
+--- !u!114 &1976148752
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1976148749}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23d535d9be77ea64c864800477fc5390, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RotacionPropia
+  eje: {x: 0, y: 1, z: 0}
+  velocidad: 20
+  activo: 1
 --- !u!1001 &2008152747
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4042,13 +4216,13 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1270582771}
+  - {fileID: 1800717496}
   m_Father: {fileID: 1055634951}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 10, y: -10}
-  m_SizeDelta: {x: 20, y: 20}
+  m_AnchoredPosition: {x: 34, y: -18.6}
+  m_SizeDelta: {x: 60, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2089857622
 MonoBehaviour:
@@ -4174,6 +4348,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2140565461}
   - component: {fileID: 2140565462}
+  - component: {fileID: 2140565463}
   m_Layer: 0
   m_Name: Uranus_Pivot
   m_TagString: Untagged
@@ -4209,7 +4384,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ab421776243f71143ae75e566e53d0d7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Orbita
-  velocidad: 8
+  velocidad: 0.12
   enOrbita: 1
 --- !u!1001 &6297576014214517901
 PrefabInstance:
@@ -5108,6 +5283,21 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &2140565463
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2140565460}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23d535d9be77ea64c864800477fc5390, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RotacionPropia
+  eje: {x: 0, y: 1, z: 0}
+  velocidad: 10
+  activo: 1
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
