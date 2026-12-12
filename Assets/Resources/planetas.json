@@ -1,0 +1,112 @@
+{
+  "planetas": [
+    {
+      "id": "sol",
+      "nombre": "SOL",
+      "nombreEn": "SUN",
+      "nombreFr": "SOLEIL",
+      "diametroKm": 1392700,
+      "distanciaSolMillonesKm": 0,
+      "periodoOrbitalDias": 0,
+      "descripcion": "Es la estrella central de nuestro sistema solar. Concentra más del 99% de toda la masa del sistema y su energía hace posible la vida en la Tierra.",
+      "descripcionEn": "The central star of our solar system. It holds over 99% of the system's total mass and its energy makes life on Earth possible.",
+      "descripcionFr": "C'est l'étoile centrale de notre système solaire. Elle concentre plus de 99 % de toute la masse du système et son énergie rend la vie possible sur Terre."
+    },
+    {
+      "id": "mercurio",
+      "nombre": "MERCURIO",
+      "nombreEn": "MERCURY",
+      "nombreFr": "MERCURE",
+      "diametroKm": 4879,
+      "distanciaSolMillonesKm": 57.9,
+      "periodoOrbitalDias": 88,
+      "descripcion": "Es el planeta más pequeño del sistema solar y el más cercano al Sol. Su superficie rocosa está cubierta de cráteres y sufre variaciones extremas de temperatura entre el día y la noche.",
+      "descripcionEn": "The smallest planet in the solar system and the closest to the Sun. Its rocky surface is covered in craters and experiences extreme temperature swings between day and night.",
+      "descripcionFr": "C'est la plus petite planète du système solaire et la plus proche du Soleil. Sa surface rocheuse est couverte de cratères et subit des variations extrêmes de température entre le jour et la nuit."
+    },
+    {
+      "id": "venus",
+      "nombre": "VENUS",
+      "nombreEn": "VENUS",
+      "nombreFr": "VÉNUS",
+      "diametroKm": 12104,
+      "distanciaSolMillonesKm": 108.2,
+      "periodoOrbitalDias": 224.7,
+      "descripcion": "Similar en tamaño a la Tierra, posee una atmósfera densa y tóxica rica en dióxido de carbono que provoca un efecto invernadero descontrolado, convirtiéndolo en el planeta más caliente.",
+      "descripcionEn": "Similar in size to Earth, it has a dense, toxic atmosphere rich in carbon dioxide that causes a runaway greenhouse effect, making it the hottest planet.",
+      "descripcionFr": "De taille similaire à la Terre, elle possède une atmosphère dense et toxique riche en dioxyde de carbone qui provoque un effet de serre incontrôlé, faisant d'elle la planète la plus chaude."
+    },
+    {
+      "id": "tierra",
+      "nombre": "TIERRA",
+      "nombreEn": "EARTH",
+      "nombreFr": "TERRE",
+      "diametroKm": 12742,
+      "distanciaSolMillonesKm": 149.6,
+      "periodoOrbitalDias": 365.25,
+      "descripcion": "Nuestro hogar y el único planeta conocido que alberga vida. Más del 70% de su superficie está cubierta de agua líquida y cuenta con una atmósfera protectora rica en nitrógeno y oxígeno.",
+      "descripcionEn": "Our home and the only known planet to harbor life. Over 70% of its surface is covered by liquid water and it has a protective atmosphere rich in nitrogen and oxygen.",
+      "descripcionFr": "Notre foyer et la seule planète connue abritant la vie. Plus de 70 % de sa surface est recouverte d'eau liquide et elle possède une atmosphère protectrice riche en azote et en oxygène."
+    },
+    {
+      "id": "marte",
+      "nombre": "MARTE",
+      "nombreEn": "MARS",
+      "nombreFr": "MARS",
+      "diametroKm": 6779,
+      "distanciaSolMillonesKm": 227.9,
+      "periodoOrbitalDias": 687,
+      "descripcion": "Conocido como el planeta rojo por el óxido de hierro de su suelo. Alberga el Monte Olimpo, el volcán más grande del sistema solar, y casquetes polares de hielo.",
+      "descripcionEn": "Known as the Red Planet due to iron oxide in its soil. It is home to Olympus Mons, the largest volcano in the solar system, and polar ice caps.",
+      "descripcionFr": "Connue comme la planète rouge en raison de l'oxyde de fer présent dans son sol. Elle abrite le mont Olympe, le plus grand volcan du système solaire, ainsi que des calottes glaciaires polaires."
+    },
+    {
+      "id": "jupiter",
+      "nombre": "JÚPITER",
+      "nombreEn": "JUPITER",
+      "nombreFr": "JUPITER",
+      "diametroKm": 139820,
+      "distanciaSolMillonesKm": 778.5,
+      "periodoOrbitalDias": 4333,
+      "descripcion": "El gigante gaseoso más grande del sistema solar, compuesto principalmente de hidrógeno y helio. Destaca por sus bandas de nubes y la Gran Mancha Roja, una tormenta gigantesca.",
+      "descripcionEn": "The largest gas giant in the solar system, composed mainly of hydrogen and helium. It stands out for its cloud bands and the Great Red Spot, a massive storm.",
+      "descripcionFr": "La plus grande géante gazeuse du système solaire, composée principalement d'hydrogène et d'hélium. Elle se distingue par ses bandes nuageuses et la Grande Tache Rouge, une tempête gigantesque."
+    },
+    {
+      "id": "saturno",
+      "nombre": "SATURNO",
+      "nombreEn": "SATURN",
+      "nombreFr": "SATURNE",
+      "diametroKm": 116460,
+      "distanciaSolMillonesKm": 1434,
+      "periodoOrbitalDias": 10759,
+      "descripcion": "Famoso por su espectacular sistema de anillos compuestos por millones de fragmentos de hielo y roca. Es un gigante gaseoso tan ligero que flotaría si existiera un océano lo bastante grande.",
+      "descripcionEn": "Famous for its spectacular ring system made of millions of ice and rock fragments. It is a gas giant so light it would float if there were an ocean large enough.",
+      "descripcionFr": "Célèbre pour son spectaculaire système d'anneaux composés de millions de fragments de glace et de roche. C'est une géante gazeuse si légère qu'elle flotterait s'il existait un océan assez grand."
+    },
+    {
+      "id": "urano",
+      "nombre": "URANO",
+      "nombreEn": "URANUS",
+      "nombreFr": "URANUS",
+      "diametroKm": 50724,
+      "distanciaSolMillonesKm": 2871,
+      "periodoOrbitalDias": 30687,
+      "descripcion": "Un gigante helado de color azul verdoso debido al metano de su atmósfera. Tiene la peculiaridad de rotar prácticamente tumbado de lado respecto a su órbita.",
+      "descripcionEn": "An ice giant with a blue-green color caused by methane in its atmosphere. It has the peculiarity of rotating practically on its side relative to its orbit.",
+      "descripcionFr": "Une géante de glaces de couleur bleu-vert due au méthane de son atmosphère. Elle a la particularité de tourner pratiquement couchée sur le côté par rapport à son orbite."
+    },
+    {
+      "id": "neptuno",
+      "nombre": "NEPTUNO",
+      "nombreEn": "NEPTUNE",
+      "nombreFr": "NEPTUNE",
+      "diametroKm": 49244,
+      "distanciaSolMillonesKm": 4495,
+      "periodoOrbitalDias": 60190,
+      "descripcion": "El planeta más lejano del Sol. Es un mundo oscuro, frío y azotado por los vientos supersónicos más violentos del sistema solar.",
+      "descripcionEn": "The farthest planet from the Sun. It is a dark, cold world whipped by the most violent supersonic winds in the solar system.",
+      "descripcionFr": "La planète la plus éloignée du Soleil. C'est un monde sombre, froid et balayé par les vents supersoniques les plus violents du système solaire."
+    }
+  ]
+}
